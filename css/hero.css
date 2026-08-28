@@ -1,0 +1,21 @@
+.hero {
+  background-color: #2e2f42;
+  color: #fff;
+}
+.hero-title {
+  font-weight: 700;
+  font-size: 56px;
+  line-height: 1.07;
+  text-align: center;
+}
+.hero-btn {
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: inherit;
+  background-color: #4d5ae5;
+  border: none;
+}
+.hero-btn:hover,
+.hero-btn:focus {
+  background-color: #404bbf;
+}
