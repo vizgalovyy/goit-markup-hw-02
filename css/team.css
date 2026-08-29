@@ -1,12 +1,18 @@
 .team {
+  background-color: #f4f4fd;
 }
 .team-title {
 }
 .team-list {
 }
 .team-item {
+  background-color: #ffffff;
 }
 .team-ill {
+  box-shadow:
+    0 2px 1px 0 rgba(46, 47, 66, 0.08),
+    0 1px 1px 0 rgba(46, 47, 66, 0.16),
+    0 1px 6px 0 rgba(46, 47, 66, 0.08);
 }
 .team-name {
   font-weight: 500;
